@@ -23,7 +23,7 @@
     "@opentradesos/db": "workspace:*",
     "@types/node": "^22.10.1",
     "postgres": "^3.4.5",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
   }
